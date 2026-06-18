@@ -1,0 +1,16 @@
+text = input("Enter text: ")
+
+words = text.split()
+print("Words:", len(words))
+
+longest = ""
+for w in words:
+    if len(w) > len(longest):
+        longest = w
+print("Longest word:", longest)
+
+vowels = 0
+for char in text.lower():
+    if char in "aeiou":
+        vowels = vowels + 1
+print("Vowels:", vowels)
